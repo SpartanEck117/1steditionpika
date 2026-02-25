@@ -2,103 +2,208 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>$PIKACHU ⚡ | Solana Meme Coin</title>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<title>Genesis Pika ⚡ | Solana Meme Coin</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+
 <style>
 body {
   margin:0;
-  font-family:'Orbitron', sans-serif;
-  background:black;
+  font-family:'Poppins', sans-serif;
+  background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
   color:white;
   text-align:center;
-  overflow-x:hidden;
 }
+
 header {
-  padding:100px 20px;
-  background:radial-gradient(circle at center, #FFD700 0%, #000 70%);
+  padding:90px 20px;
 }
+
 h1 {
-  font-size:3.5rem;
+  font-size:3.2rem;
+  font-weight:900;
   color:#FFD700;
   text-shadow:0 0 20px #FFD700;
 }
-p { max-width:650px; margin:20px auto; }
+
+.genesis-badge {
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 25px;
+  border:2px solid gold;
+  border-radius:14px;
+  font-weight:700;
+  color:#FFD700;
+  box-shadow:0 0 15px rgba(255,215,0,0.6);
+}
+
+.tagline {
+  margin-top:20px;
+  font-size:1.2rem;
+  color:#14F195;
+}
+
+p {
+  max-width:750px;
+  margin:25px auto;
+}
+
 .btn {
   display:inline-block;
   padding:14px 28px;
   margin:10px;
-  border-radius:8px;
+  border-radius:10px;
   font-weight:700;
   text-decoration:none;
-  transition:0.3s;
+  transition:0.2s ease;
 }
-.buy { background:#14F195; color:black; }
-.secondary { background:#9945FF; color:white; }
-.btn:hover { transform:scale(1.05); }
-.section { padding:80px 20px; }
-.cards { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+
+.buy {
+  background:#14F195;
+  color:black;
+}
+
+.buy:hover {
+  transform:scale(1.05);
+}
+
+.secondary {
+  background:#9945FF;
+  color:white;
+}
+
+.secondary:hover {
+  transform:scale(1.05);
+}
+
+.section {
+  padding:80px 20px;
+}
+
+.cards {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:25px;
+}
+
 .card {
-  background:#111;
-  padding:30px;
+  background:rgba(255,255,255,0.06);
+  padding:25px;
   border-radius:15px;
   width:260px;
-  box-shadow:0 0 15px rgba(255,215,0,0.3);
+  backdrop-filter:blur(10px);
 }
-footer { padding:30px; opacity:0.6; }
+
+.ca-box {
+  background:#111;
+  padding:18px;
+  border-radius:10px;
+  word-break:break-all;
+  margin:20px auto;
+  max-width:750px;
+  font-size:0.9rem;
+}
+
+footer {
+  padding:30px;
+  opacity:0.6;
+  font-size:0.9rem;
+}
 </style>
 </head>
 
 <body>
 
 <header>
-<h1>$PIKACHU ⚡</h1>
-<p>The most electrifying meme on Solana. Zero gas wars. Pure lightning energy.</p>
 
-<a href="https://jup.ag/swap/SOL-YOURTOKENADDRESS" class="btn buy">⚡ Buy on Jupiter</a>
-<a href="https://dexscreener.com/solana/YOURTOKENADDRESS" class="btn secondary">📊 Chart</a>
-<a href="#contract" class="btn secondary">📄 Contract</a>
+<h1>Genesis Pika ⚡</h1>
+
+<div class="genesis-badge">
+GENESIS EDITION PIKA CARD
+</div>
+
+<div class="tagline">
+Launched during the Pump era • Built on Solana ⚡
+</div>
+
+<p>
+A collectible-inspired electric meme token designed for speed, energy, and community momentum.
+Pure Solana voltage. No slow chains. No high gas.
+</p>
+
+<a href="https://jup.ag/swap/SOL-4YxV9kBRu6RzaHQ7xR3JpSUfNS88KCVT9Fr3TL4gpump" class="btn buy" target="_blank">
+⚡ Buy on Jupiter
+</a>
+
+<a href="https://dexscreener.com/solana/4YxV9kBRu6RzaHQ7xR3JpSUfNS88KCVT9Fr3TL4gpump" class="btn secondary" target="_blank">
+📊 View Chart
+</a>
+
+<a href="https://twitter.com/i/communities/2026643603641041240" class="btn secondary" target="_blank">
+🐦 Join X Community
+</a>
+
 </header>
 
 <section class="section">
-<h2>About</h2>
-<p>
-$PIKACHU is a lightning-charged Solana meme coin built for speed, community, and pure degen voltage.
-Fast chain. No high gas. Shock the market.
-</p>
-</section>
-
-<section class="section">
 <h2>Tokenomics</h2>
-<div class="cards">
-<div class="card"><strong>Supply</strong><p>1,000,000,000</p></div>
-<div class="card"><strong>Tax</strong><p>0% Buy / 0% Sell</p></div>
-<div class="card"><strong>Liquidity</strong><p>Locked</p></div>
-<div class="card"><strong>Chain</strong><p>Solana</p></div>
-</div>
-</section>
 
-<section class="section" id="contract">
-<h2>Contract Address</h2>
-<p id="ca">YOURTOKENADDRESS</p>
-<button class="btn buy" onclick="copyCA()">Copy Address</button>
+<div class="cards">
+<div class="card">
+<strong>Total Supply</strong>
+<p>1,000,000,000</p>
+</div>
+
+<div class="card">
+<strong>Tax</strong>
+<p>0% Buy / 0% Sell</p>
+</div>
+
+<div class="card">
+<strong>Liquidity</strong>
+<p>Community Driven</p>
+</div>
+
+<div class="card">
+<strong>Chain</strong>
+<p>Solana</p>
+</div>
+</div>
+
 </section>
 
 <section class="section">
-<h2>Join the Storm ⚡</h2>
-<a href="https://twitter.com/YOURHANDLE" class="btn secondary">Twitter</a>
-<a href="https://t.me/YOURTG" class="btn secondary">Telegram</a>
+<h2>Contract Address (CA)</h2>
+
+<div class="ca-box" id="ca">
+4YxV9kBRu6RzaHQ7xR3JpSUfNS88KCVT9Fr3TL4gpump
+</div>
+
+<button class="btn buy" onclick="copyCA()">
+Copy Contract Address
+</button>
+
+</section>
+
+<section class="section">
+<h2>Join The Storm ⚡</h2>
+
+<a href="https://twitter.com/i/communities/2026643603641041240" class="btn secondary" target="_blank">
+Twitter / X Community
+</a>
+
 </section>
 
 <footer>
-$PIKACHU ⚡ | Built on Solana | Not financial advice
+Genesis Pika ⚡ | Built on Solana | Community Meme Token | Not financial advice
 </footer>
 
 <script>
 function copyCA() {
   const text = document.getElementById("ca").innerText;
   navigator.clipboard.writeText(text);
-  alert("Contract copied!");
+  alert("Contract address copied!");
 }
 </script>
 
