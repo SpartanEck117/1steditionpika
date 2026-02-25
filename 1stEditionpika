@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>$PIKACHU ⚡ | Solana Meme Coin</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body {
+  margin:0;
+  font-family:'Orbitron', sans-serif;
+  background:black;
+  color:white;
+  text-align:center;
+  overflow-x:hidden;
+}
+header {
+  padding:100px 20px;
+  background:radial-gradient(circle at center, #FFD700 0%, #000 70%);
+}
+h1 {
+  font-size:3.5rem;
+  color:#FFD700;
+  text-shadow:0 0 20px #FFD700;
+}
+p { max-width:650px; margin:20px auto; }
+.btn {
+  display:inline-block;
+  padding:14px 28px;
+  margin:10px;
+  border-radius:8px;
+  font-weight:700;
+  text-decoration:none;
+  transition:0.3s;
+}
+.buy { background:#14F195; color:black; }
+.secondary { background:#9945FF; color:white; }
+.btn:hover { transform:scale(1.05); }
+.section { padding:80px 20px; }
+.cards { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+.card {
+  background:#111;
+  padding:30px;
+  border-radius:15px;
+  width:260px;
+  box-shadow:0 0 15px rgba(255,215,0,0.3);
+}
+footer { padding:30px; opacity:0.6; }
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>$PIKACHU ⚡</h1>
+<p>The most electrifying meme on Solana. Zero gas wars. Pure lightning energy.</p>
+
+<a href="https://jup.ag/swap/SOL-YOURTOKENADDRESS" class="btn buy">⚡ Buy on Jupiter</a>
+<a href="https://dexscreener.com/solana/YOURTOKENADDRESS" class="btn secondary">📊 Chart</a>
+<a href="#contract" class="btn secondary">📄 Contract</a>
+</header>
+
+<section class="section">
+<h2>About</h2>
+<p>
+$PIKACHU is a lightning-charged Solana meme coin built for speed, community, and pure degen voltage.
+Fast chain. No high gas. Shock the market.
+</p>
+</section>
+
+<section class="section">
+<h2>Tokenomics</h2>
+<div class="cards">
+<div class="card"><strong>Supply</strong><p>1,000,000,000</p></div>
+<div class="card"><strong>Tax</strong><p>0% Buy / 0% Sell</p></div>
+<div class="card"><strong>Liquidity</strong><p>Locked</p></div>
+<div class="card"><strong>Chain</strong><p>Solana</p></div>
+</div>
+</section>
+
+<section class="section" id="contract">
+<h2>Contract Address</h2>
+<p id="ca">YOURTOKENADDRESS</p>
+<button class="btn buy" onclick="copyCA()">Copy Address</button>
+</section>
+
+<section class="section">
+<h2>Join the Storm ⚡</h2>
+<a href="https://twitter.com/YOURHANDLE" class="btn secondary">Twitter</a>
+<a href="https://t.me/YOURTG" class="btn secondary">Telegram</a>
+</section>
+
+<footer>
+$PIKACHU ⚡ | Built on Solana | Not financial advice
+</footer>
+
+<script>
+function copyCA() {
+  const text = document.getElementById("ca").innerText;
+  navigator.clipboard.writeText(text);
+  alert("Contract copied!");
+}
+</script>
+
+</body>
+</html>
